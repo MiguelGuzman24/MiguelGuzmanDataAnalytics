@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Miguel Ángel Guzmán | Data Analytics – Business Intelligence en Perú</title>
+<meta name="description" content="Consultor de Business Intelligence y Data Analytics en Perú: dashboards gerenciales, automatización de reportes y soluciones web para decidir mejor.">
+<meta property="og:title" content="Miguel Ángel Guzmán | Data Analytics"><meta property="og:description" content="Transformamos tus datos en decisiones inteligentes.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://TU-DOMINIO.com/">
+<meta property="og:url" content="https://TU-DOMINIO.com/"><meta property="og:locale" content="es_PE"><meta property="og:site_name" content="Miguel Ángel Guzmán | Data Analytics">
+<meta property="og:image" content="https://TU-DOMINIO.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://TU-DOMINIO.com/og-image.png"><meta name="theme-color" content="#080B12">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","url":"https://TU-DOMINIO.com/","image":"https://TU-DOMINIO.com/og-image.png","sameAs":["https://www.linkedin.com/in/miguel-angel-guzman-huaman-442038243"],"name":"Miguel Ángel Guzmán | Data Analytics","areaServed":["PE","LATAM"],"email":"miguelangelguzmanhuaman4@gmail.com","telephone":"+51963307087","description":"Business Intelligence, dashboards, automatización y desarrollo web empresarial."}</script>
+<style>
+:root{color-scheme:dark;--bg:#080B12;--navy:#101827;--b:#2563EB;--c:#38BDF8;--t:#F8FAFC;--m:#94A3B8;--line:rgba(148,163,184,.18);--card:rgba(16,24,39,.7)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px;height:auto}
+body{background:var(--bg);color:var(--t);font:16px/1.6 Inter,Manrope,system-ui,sans-serif;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(600px 400px at 85% 5%,rgba(37,99,235,.25),transparent),radial-gradient(500px 400px at 0 40%,rgba(56,189,248,.1),transparent)}
+a{color:inherit;text-decoration:none}section{padding:80px 20px;max-width:1150px;margin:auto}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.1;letter-spacing:-.03em}h2{font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.2;letter-spacing:-.02em;margin-bottom:12px}
+.g{background:linear-gradient(90deg,var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+p.s{color:var(--m);max-width:680px;margin-bottom:34px}
+nav{position:sticky;top:0;z-index:20;background:rgba(8,11,18,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav div{max-width:1150px;margin:auto;padding:12px 20px;display:flex;align-items:center;gap:22px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;margin-right:auto}.mg{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--b),var(--c));display:grid;place-items:center;font-size:.8rem;font-weight:800}
+nav a.l{color:var(--m);font-size:.9rem}nav a.l:hover{color:var(--t)}@media(max-width:900px){nav a.l{display:none}}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;border:1px solid var(--line);cursor:pointer;color:var(--t);background:transparent;font:inherit;font-weight:600;transition:.2s}
+.btn:hover{transform:translateY(-2px)}.pri{background:linear-gradient(135deg,var(--b),#1d4ed8);border-color:transparent;box-shadow:0 6px 24px rgba(37,99,235,.35)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:.25s}.card:hover{border-color:rgba(56,189,248,.5);transform:translateY(-3px)}
+.card h3{font-size:1.05rem;margin-bottom:8px}.card p,.card li{color:var(--m);font-size:.92rem}.card ul{padding-left:18px;margin:10px 0}
+.ic{font-size:1.6rem;margin-bottom:8px}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;min-height:82vh}@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.hero p{color:var(--m);margin:18px 0 28px;font-size:1.08rem}.row{display:flex;gap:12px;flex-wrap:wrap}
+.float{position:relative;height:340px}.float .card{position:absolute;padding:16px;width:60%;animation:fl 6s ease-in-out infinite}
+.float .card:nth-child(1){top:0;left:0}.float .card:nth-child(2){top:90px;right:0;animation-delay:-2s}.float .card:nth-child(3){bottom:0;left:8%;animation-delay:-4s}
+@keyframes fl{50%{transform:translateY(-10px)}}.k{font-size:1.5rem;font-weight:700}.up{color:#34d399;font-size:.8rem}.dn{color:#f87171;font-size:.8rem}
+.tr{text-align:center;font-size:1.3rem;padding:50px 20px;color:var(--c)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tabs button{padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--m);cursor:pointer;font:inherit}.tabs button.on{background:var(--b);color:#fff;border-color:var(--b)}
+.dash{background:#0b1220;border:1px solid var(--line);border-radius:18px;padding:20px}.fil{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+select{background:var(--navy);color:var(--t);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;font-size:.9rem}
+.kp{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-bottom:16px}.kp div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}.kp small{color:var(--m)}
+.ch{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.ch div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;height:260px;position:relative}
+.ins{margin-top:14px;padding:14px;border-left:3px solid var(--c);background:rgba(56,189,248,.07);border-radius:8px;color:#cbd5e1;font-size:.92rem}.ins b{color:var(--t)}
+.al{color:#fca5a5}.empty{padding:30px;text-align:center;color:var(--m)}
+.steps{counter-reset:s;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.steps .card:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--b);margin-bottom:10px;font-weight:700}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}summary{cursor:pointer;font-weight:600}details p{color:var(--m);margin-top:10px;font-size:.94rem}
+form{display:grid;gap:12px}input,textarea,form select{width:100%;background:var(--navy);color:var(--t);border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit}
+.two{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}#msg{padding:12px;border-radius:10px;display:none}#msg.ok{display:block;background:rgba(52,211,153,.15)}#msg.er{display:block;background:rgba(248,113,113,.15)}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;font-size:1.6rem;box-shadow:0 8px 24px rgba(0,0,0,.4);z-index:30}
+footer{text-align:center;color:var(--m);padding:40px 20px;border-top:1px solid var(--line);font-size:.85rem}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style></head><body>
+<nav><div><a class="logo" href="#inicio"><span class="mg">MG</span>Miguel Ángel Guzmán</a>
+<a class="l" href="#servicios">Servicios</a><a class="l" href="#dashboards">Dashboards</a><a class="l" href="#proceso">Proceso</a><a class="l" href="#experiencia">Experiencia</a><a class="l" href="#faq">FAQ</a><a class="btn pri" href="#contacto">Contacto</a></div></nav>
+
+<section id="inicio" class="hero"><div>
+<h1>Transformamos tus datos en <span class="g">decisiones inteligentes</span></h1>
+<p>Te ayudo a convertir información dispersa en dashboards estratégicos y herramientas digitales, para que entiendas qué está pasando en tu empresa y actúes a tiempo.</p>
+<div class="row"><a class="btn pri" href="#servicios">Explorar soluciones</a><a class="btn" href="#dashboards">Ver dashboards interactivos</a></div></div>
+<div class="float" aria-hidden="true"><div class="card"><small>Ventas del mes</small><div class="k">S/ 1.28 M</div><span class="up">▲ 12.4 % vs. mes anterior</span></div>
+<div class="card"><small>Cumplimiento de objetivos</small><div class="k">96 %</div><svg viewBox="0 0 100 24" width="100%"><polyline fill="none" stroke="#38BDF8" stroke-width="2" points="0,20 15,16 30,18 45,10 60,12 75,6 100,3"/></svg></div>
+<div class="card"><small>Alerta de indicadores</small><div class="k">3 productos</div><span class="dn">● stock bajo el mínimo</span></div></div></section>
+
+<section id="problemas" class="rv"><h2>¿Tu empresa tiene información, pero no siempre tiene respuestas?</h2><p class="s"></p>
+<div class="grid">
+<div class="card"><div class="ic">📑</div><h3>Excel y reportes desconectados</h3><p>Decenas de archivos que nadie termina de consolidar.</p></div>
+<div class="card"><div class="ic">⏳</div><h3>Reportes comerciales lentos</h3><p>Días de trabajo manual para ver lo que ya pasó.</p></div>
+<div class="card"><div class="ic">💰</div><h3>Rentabilidad poco clara</h3><p>No saber qué productos realmente dejan margen.</p></div>
+<div class="card"><div class="ic">🧑‍💼</div><h3>Vendedores sin seguimiento</h3><p>Rendimiento medido tarde o de forma subjetiva.</p></div>
+<div class="card"><div class="ic">🕰️</div><h3>Información desactualizada</h3><p>Decisiones tomadas con datos de semanas atrás.</p></div>
+<div class="card"><div class="ic">🧩</div><h3>Áreas con datos dispersos</h3><p>Cada área con su propia versión de la verdad.</p></div></div>
+<div class="tr">Es momento de dejar de buscar información y empezar a utilizarla para tomar decisiones.</div></section>
+
+<section id="servicios" class="rv"><h2>Cómo puedo ayudarte</h2><p class="s">Soluciones pensadas para mejorar la velocidad y la calidad de tus decisiones.</p>
+<div class="grid">
+<div class="card"><div class="ic">📊</div><h3>Business Intelligence & Dashboards</h3><ul><li>Dashboards gerenciales, comerciales y financieros</li><li>Seguimiento de objetivos</li><li>Inventarios y logística</li></ul><p><b>Beneficio:</b> visualiza tu negocio en un solo lugar y detecta desviaciones a tiempo.</p><br><a class="btn" href="#contacto" data-s="Dashboards y Business Intelligence">Consultar servicio</a></div>
+<div class="card"><div class="ic">⚙️</div><h3>Data Analytics & Automatización</h3><ul><li>Limpieza e integración de datos</li><li>Automatización de reportes</li><li>Modelamiento de información</li></ul><p><b>Beneficio:</b> menos trabajo manual, información confiable y organizada.</p><br><a class="btn" href="#contacto" data-s="Data Analytics y automatización">Consultar servicio</a></div>
+<div class="card"><div class="ic">🌐</div><h3>Desarrollo de soluciones web</h3><ul><li>Páginas y sistemas web a medida</li><li>Plataformas de seguimiento</li><li>Digitalización de procesos</li></ul><p><b>Beneficio:</b> herramientas que facilitan el trabajo de tus equipos.</p><br><a class="btn" href="#contacto" data-s="Desarrollo web">Consultar servicio</a></div>
+<div class="card"><div class="ic">🧭</div><h3>Consultoría BI & Acompañamiento</h3><ul><li>Diseño de indicadores de gestión</li><li>Mantenimiento y nuevos reportes</li><li>Acompañamiento mensual</li></ul><p><b>Beneficio:</b> mantener la solución útil y alineada al negocio.</p><br><a class="btn" href="#contacto" data-s="Consultoría y acompañamiento">Consultar servicio</a></div></div></section>
+
+<section id="dashboards" class="rv"><h2>Descubre lo que tus datos pueden revelar sobre tu negocio</h2>
+<p class="s">Explora estas demostraciones interactivas. Todos los datos son ficticios y no corresponden a empresas ni clientes reales.</p>
+<div class="tabs" id="tabs"><button class="on" data-t="0">Comercial y ventas</button><button data-t="1">Inventarios y logística</button><button data-t="2">Gerencial integral</button></div>
+<div class="dash" id="dash"></div></section>
+
+<section id="proceso" class="rv"><h2>De la información dispersa a decisiones estratégicas</h2><p class="s"></p>
+<div class="steps"><div class="card"><h3>Diagnóstico</h3><p>Entiendo tus procesos, necesidades y objetivos.</p></div><div class="card"><h3>Recopilación</h3><p>Identifico las fuentes de información que ya tienes.</p></div><div class="card"><h3>Transformación</h3><p>Limpio, organizo e integro tus datos.</p></div><div class="card"><h3>Desarrollo</h3><p>Construyo dashboards y soluciones a tu medida.</p></div><div class="card"><h3>Seguimiento</h3><p>Te acompaño para mantener y mejorar.</p></div></div></section>
+
+<section id="experiencia" class="rv"><h2>Experiencia técnica con visión de negocio</h2>
+<p class="s">Soy Miguel Ángel Guzmán Huamán, Ingeniero de Computación y Sistemas. Tengo 3 años de experiencia en análisis de datos y dashboards, y he presentado indicadores a gerencias y directorios. Entiendo tu negocio porque trabajo con los equipos comerciales, no solo con los números.</p>
+<div class="grid"><div class="card"><h3>Grupo Lucky</h3><p>Creación, limpieza y recopilación de datos; actualización de dashboards y exposición de resultados a gerentes y encargados, con insights construidos tras conversar con los vendedores para entender la situación real.</p></div>
+<div class="card"><h3>Medical Store Asociados</h3><p>Dashboards para seguimiento de ventas, promociones y desarrollo de productos; consolidación y análisis de información comercial; exposición de resultados a niveles gerenciales.</p></div>
+<div class="card"><h3>Proyecto: “Visita Médica”</h3><p>Solución web para el seguimiento de visitas a doctores y apoyo a la promoción de productos.</p></div></div>
+<p class="s" style="margin-top:18px">Herramientas: Power BI · Excel · SQL · Python · Power Query · DAX (nivel intermedio-avanzado). Experiencia presentada como trayectoria profesional; no se publica información confidencial de empleadores.</p></section>
+
+<section id="planes" class="rv"><h2>Tu negocio evoluciona. Tus indicadores también</h2><p class="s">Cada proyecto se cotiza según complejidad, fuentes de datos y alcance.</p>
+<div class="grid"><div class="card"><h3>Mantenimiento y optimización</h3><p>Para empresas con dashboards que deben mantenerse al día.</p><ul><li>Mantenimiento y revisión de funcionamiento</li><li>Actualización de indicadores</li><li>Corrección de incidencias</li><li>Ajustes de visualización</li></ul></div>
+<div class="card"><h3>Desarrollo continuo</h3><p>Para empresas que evolucionan sus herramientas constantemente.</p><ul><li>Mantenimiento de soluciones existentes</li><li>Nuevos indicadores y dashboards</li><li>Nuevas fuentes de datos</li><li>Mejoras funcionales y acompañamiento analítico</li></ul></div></div>
+<br><a class="btn pri" href="#contacto">Conversemos sobre tu proyecto</a></section>
+
+<section id="faq" class="rv"><h2>Preguntas frecuentes</h2><p class="s"></p>
+<details><summary>¿Qué necesita mi empresa para implementar un dashboard?</summary><p>Tener identificadas las preguntas de negocio y acceso a las fuentes de datos (Excel, sistemas, bases de datos). Lo demás se define en el diagnóstico.</p></details>
+<details><summary>¿Pueden trabajar con archivos Excel?</summary><p>Sí, Excel es una fuente habitual y se puede ordenar y automatizar su consolidación.</p></details>
+<details><summary>¿Pueden integrar información de diferentes sistemas?</summary><p>En general sí; depende de qué acceso ofrezca cada sistema, algo que se evalúa en el diagnóstico.</p></details>
+<details><summary>¿Los dashboards se actualizan automáticamente?</summary><p>Pueden hacerlo si las fuentes permiten una conexión o carga periódica; se confirma tras evaluar tus fuentes.</p></details>
+<details><summary>¿Puedo ver mis indicadores desde el celular?</summary><p>Sí, se diseñan pensando en pantallas móviles; los detalles dependen de la herramienta elegida.</p></details>
+<details><summary>¿Trabajan con empresas de cualquier sector?</summary><p>Sí; la metodología es transversal y se adapta a las particularidades de cada negocio.</p></details>
+<details><summary>¿Ofrecen mantenimiento mensual?</summary><p>Sí, mediante los planes de acompañamiento descritos arriba.</p></details>
+<details><summary>¿Cuánto cuesta y cuánto tiempo toma?</summary><p>Depende de la complejidad, las fuentes de datos y el alcance. Tras una conversación inicial se entrega una cotización con plazos realistas.</p></details>
+<details><summary>¿Pueden desarrollar sistemas web personalizados?</summary><p>Sí, según el alcance del proceso a digitalizar.</p></details></section>
+
+<section id="contacto" class="rv"><h2>¿Listo para tomar mejores decisiones?</h2>
+<p class="s">Cuéntame qué información necesita gestionar tu empresa y encontremos juntos la solución adecuada.</p>
+<div class="row" style="margin-bottom:26px"><a class="btn pri" id="wa2" target="_blank" rel="noopener">Escribirme por WhatsApp</a></div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+<div class="card"><h3>Contacto directo</h3><p>📱 <a href="https://wa.me/51963307087" target="_blank" rel="noopener">+51 963307087</a><br>✉️ <a href="mailto:miguelangelguzmanhuaman4@gmail.com">miguelangelguzmanhuaman4@gmail.com</a><br>🔗 <a href="https://www.linkedin.com/in/miguel-angel-guzman-huaman-442038243" target="_blank" rel="noopener">LinkedIn</a></p><br><p>Respondo por WhatsApp: mensaje, llamada o videollamada, como te resulte más cómodo.</p></div></div></section>
+
+<footer>© 2026 Miguel Ángel Guzmán | Data Analytics<br>“No se trata de tener más datos. Se trata de tomar mejores decisiones con ellos.”</footer>
+<a class="wa" id="wa" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+<script>
+const WA="https://wa.me/51963307087?text="+encodeURIComponent("Hola, Miguel Ángel. He visitado tu página web y estoy interesado en conocer cómo tus soluciones de Data Analytics y Business Intelligence pueden ayudar a mi empresa. Me gustaría coordinar una reunión");
+["wa","wa2"].forEach(i=>document.getElementById(i).href=WA);
+document.querySelectorAll("[data-s]").forEach(a=>{a.href="https://wa.me/51963307087?text="+encodeURIComponent("Hola, Miguel Ángel. Me interesa el servicio de "+a.dataset.s+". ¿Podemos conversar?");a.target="_blank";a.rel="noopener"});
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.08});document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+// ===== DASHBOARDS (datos ficticios, calculados desde una única fuente) =====
+const MS=["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"],R=["Lima","Norte","Sur","Centro"],C=["Analgésicos","Cuidado personal","Nutrición","Dermocosmética"],MG=[.22,.31,.26,.35];
+const val=(y,m,r,c)=>Math.round((40+r*9+c*7)*(1+.02*m+(m==11?.25:0))*(y==2025?1.14:1)*10); // miles S/
+const meta=(y,m,r,c)=>Math.round(val(y,m,r,c)*(.93+.02*((r+c+m)%4)));
+const ch={},col=["#2563EB","#38BDF8","#818cf8","#34d399"],fmt=n=>"S/ "+(n>=1e3?(n/1e3).toFixed(2)+" M":n.toLocaleString("es-PE")+" mil"),pc=(a,b)=>b?((a/b-1)*100):null;
+const tag=p=>p==null?"—":`<span class="${p>=0?"up":"dn"}">${p>=0?"▲":"▼"} ${Math.abs(p).toFixed(1)} %</span>`;
+function mk(id,cfg){if(ch[id])ch[id].destroy();const c=document.getElementById(id);if(!c)return;Chart.defaults.color="#94A3B8";Chart.defaults.borderColor="rgba(148,163,184,.15)";cfg.options=Object.assign({responsive:true,maintainAspectRatio:false},cfg.options||{});ch[id]=new Chart(c,cfg)}
+const opt=(id,arr,all)=>`<select id="${id}">${all?`<option value="-1">${all}</option>`:""}${arr.map((x,i)=>`<option value="${i}">${x}</option>`).join("")}</select>`;
+const kp=a=>`<div class="kp">${a.map(k=>`<div><small>${k[0]}</small><div class="k">${k[1]}</div>${k[2]||""}</div>`).join("")}</div>`;
+const SV=["Ana R. (Lima)","Luis M. (Lima)","Carla P. (Norte)","Jorge T. (Norte)","Rosa Q. (Sur)","Diego S. (Sur)","Marta V. (Centro)","Pablo C. (Centro)"],SC=[1.04,.97,1.01,.93,1.06,.99,.95,1.02],SH=[.55,.45],fr=a=>SH[0]*SC[2*a]+SH[1]*SC[2*a+1];
+function sales(){const D=document.getElementById("dash");
+D.innerHTML=`<div class="fil"><select id="y"><option>2025</option><option>2024</option></select>${opt("mo",MS,"Todo el año")}${opt("r",R,"Todas las regiones")}${opt("v",SV,"Todos los vendedores")}${opt("c",C,"Todas las categorías")}<button class="btn" id="rs">Restablecer</button></div><div id="o"></div>`;
+const $=s=>D.querySelector(s),o=$("#o");
+const draw=()=>{const y=+$("#y").value,mo=+$("#mo").value,r=+$("#r").value,v=+$("#v").value,c=+$("#c").value,mm=mo<0?[...Array(12).keys()]:[mo],cc=c<0?[0,1,2,3]:[c];
+ if(v>=0&&r>=0&&(v>>1)!=r){o.innerHTML='<div class="empty">Ese vendedor no pertenece a la región elegida. Ajusta los filtros o restablécelos.</div>';return}
+ const rr=v>=0?[v>>1]:r<0?[0,1,2,3]:[r];
+ const A=(Y,m,a,b,s=v)=>val(Y,m,a,b)*(s>=0?SH[s%2]*SC[s]:fr(a)),Mt=(Y,m,a,b,s=v)=>meta(Y,m,a,b)*(s>=0?SH[s%2]:1);
+ const sum=(Y,f,ms=mm,ra=rr,ca=cc)=>{let t=0;ms.forEach(m=>ra.forEach(a=>ca.forEach(b=>t+=f(Y,m,a,b))));return Math.round(t)};
+ const T=sum(y,A),P=sum(y-1,A),M=sum(y,Mt);
+ let mg=0;rr.forEach(a=>cc.forEach(b=>mm.forEach(m=>mg+=A(y,m,a,b)*MG[b])));mg=mg/T*100;
+ const cl=Math.round(T/2.1),tk=T*1000/(cl*3.4);
+ const byC=C.map((_,b)=>cc.includes(b)?sum(y,A,mm,rr,[b]):0),byR=R.map((_,a)=>rr.includes(a)?sum(y,A,mm,[a]):0),gC=C.map((_,b)=>cc.includes(b)?pc(byC[b],sum(y-1,A,mm,rr,[b])):-99);
+ const sl=SV.map((_,s)=>(v>=0?s==v:rr.includes(s>>1))?s:-1).filter(s=>s>=0),sf=(s,F)=>sum(y,(Y,m,a,b)=>F(Y,m,a,b,s),mm,[s>>1]),sv=sl.map(s=>sf(s,A)),sc=sl.map(s=>sf(s,A)/sf(s,Mt)*100);
+ o.innerHTML=kp([["Ventas totales",fmt(T)],["Crecimiento vs "+(y-1),y>2024?tag(pc(T,P)):"n/d"],["Cumplimiento",(T/M*100).toFixed(1)+" %"],["Ticket promedio","S/ "+Math.round(tk).toLocaleString("es-PE")],["Clientes",cl.toLocaleString("es-PE")],["Margen comercial",mg.toFixed(1)+" %"]])+`<div class="ch"><div><canvas id="c1"></canvas></div><div><canvas id="c2"></canvas></div><div><canvas id="c3"></canvas></div><div><canvas id="c4"></canvas></div><div><canvas id="c5"></canvas></div></div>`;
+ const ser=Y=>MS.map((_,m)=>sum(Y,A,[m])),ds=[{label:""+y,data:ser(y),borderColor:"#38BDF8",tension:.35}];if(y>2024)ds.push({label:""+(y-1),data:ser(y-1),borderColor:"#64748b",borderDash:[5,4],tension:.35});
+ mk("c1",{type:"line",data:{labels:MS,datasets:ds},options:{plugins:{title:{display:true,text:"Evolución mensual (S/ miles)"}}}});
+ mk("c2",{type:"doughnut",data:{labels:C,datasets:[{data:byC,backgroundColor:col,borderWidth:0}]},options:{plugins:{title:{display:true,text:"Ventas por categoría"}}}});
+ mk("c3",{type:"bar",data:{labels:R,datasets:[{label:"Ventas",data:byR,backgroundColor:"#2563EB"}]},options:{plugins:{title:{display:true,text:"Ventas por región (S/ miles)"},legend:{display:false}}}});
+ mk("c4",{type:"bar",data:{labels:MS,datasets:[{label:"Ventas",data:ser(y),backgroundColor:"#38BDF8"},{label:"Meta",data:MS.map((_,m)=>sum(y,Mt,[m])),backgroundColor:"#334155"}]},options:{plugins:{title:{display:true,text:"Cumplimiento: ventas vs. meta"}}}});
+ mk("c5",{type:"bar",data:{labels:sl.map(s=>SV[s]),datasets:[{label:"Ventas",data:sv,backgroundColor:"#818cf8"}]},options:{indexAxis:"y",plugins:{title:{display:true,text:"Ventas por vendedor (S/ miles)"},legend:{display:false}}}});
+ const bi=a=>a.indexOf(Math.max(...a));
+ o.insertAdjacentHTML("beforeend",`<div class="ins"><b>Insights automáticos:</b> la región con mayor facturación es <b>${R[bi(byR)]}</b>; la categoría con mayor participación es <b>${C[bi(byC)]}</b> (${(Math.max(...byC)/T*100).toFixed(0)} %)${y>2024?`; la de mayor crecimiento es <b>${C[bi(gC)]}</b> (+${Math.max(...gC).toFixed(1)} %)`:""}; el vendedor con mejor cumplimiento es <b>${SV[sl[bi(sc)]]}</b> (${Math.max(...sc).toFixed(1)} %); el cumplimiento global es ${(T/M*100).toFixed(1)} %.</div>`)};
+["#y","#mo","#r","#v","#c"].forEach(s=>$(s).onchange=draw);$("#rs").onclick=()=>{$("#y").value="2025";["#mo","#r","#v","#c"].forEach(s=>$(s).value="-1");draw()};draw()}
+const P=[["Paracetamol 500 mg",0,0,1200,800,14,3.2],["Ibuprofeno 400 mg",0,1,300,600,9,2.1],["Crema hidratante",1,0,420,300,6,1.4],["Shampoo medicado",1,1,150,250,12,1.9],["Vitamina C",2,0,900,500,18,4.0],["Proteína en polvo",2,1,0,90,0,0.2],["Protector solar",3,0,260,200,5,1.1],["Sérum facial",3,1,70,120,8,0.9]],AL=["Almacén Lima","Almacén Arequipa"]; // [nombre,cat,alm,stock,mín,costo S/,rotación]
+function inv(){const D=document.getElementById("dash");D.innerHTML=`<div class="fil">${opt("c",C,"Todas las categorías")}<select id="p"><option value="-1">Todos los productos</option>${P.map((p,i)=>`<option value="${i}">${p[0]}</option>`).join("")}</select>${opt("a",AL,"Todos los almacenes")}<select id="n"><option value="3">Últimos 3 meses</option><option value="6">Últimos 6 meses</option><option value="12">Últimos 12 meses</option></select><button class="btn" id="rs">Restablecer</button></div><div id="o"></div>`;
+ const draw=()=>{const g=s=>+D.querySelector(s).value,c=g("#c"),pi=g("#p"),a=g("#a"),n=g("#n"),L=P.filter((p,i)=>(c<0||p[1]==c)&&(pi<0||i==pi)&&(a<0||p[2]==a)),o=D.querySelector("#o");
+ if(!L.length){o.innerHTML='<div class="empty">Sin datos para esta combinación de filtros.</div>';return}
+ const V=L.reduce((s,p)=>s+p[3]*p[5],0),crit=L.filter(p=>p[3]<p[4]),zero=L.filter(p=>p[6]<.5),rot=L.reduce((s,p)=>s+p[6],0)/L.length,tot=L.reduce((s,p)=>s+p[3],0);
+ o.innerHTML=kp([["Inventario valorizado","S/ "+V.toLocaleString("es-PE")],["Productos disponibles",L.filter(p=>p[3]>0).length+" / "+L.length],["Stock crítico",crit.length],["Rotación promedio",rot.toFixed(1)+"x"],["Días de inventario",Math.round(365/rot)],["Sin movimiento",zero.length]])+`<div class="ch"><div><canvas id="c1"></canvas></div><div><canvas id="c2"></canvas></div><div><canvas id="c3"></canvas></div><div><canvas id="c4"></canvas></div></div><div class="ins al"><b>Alertas:</b> ${crit.length?crit.map(p=>p[0]+(p[3]==0?" (agotado)":` (${p[3]} u. vs mín. ${p[4]})`)).join("; "):"sin productos bajo el stock mínimo"}. <span style="color:#cbd5e1">Oportunidad: revisar compras de productos con rotación menor a 1.5x.</span></div>`;
+ mk("c1",{type:"bar",data:{labels:L.map(p=>p[0]),datasets:[{label:"Stock",data:L.map(p=>p[3]),backgroundColor:L.map(p=>p[3]<p[4]?"#f87171":"#2563EB")},{label:"Mínimo",data:L.map(p=>p[4]),backgroundColor:"#475569"}]},options:{plugins:{title:{display:true,text:"Stock disponible vs. mínimo"}}}});
+ mk("c2",{type:"bar",data:{labels:L.map(p=>p[0]),datasets:[{label:"Rotación",data:L.map(p=>p[6]),backgroundColor:"#38BDF8"}]},options:{indexAxis:"y",plugins:{title:{display:true,text:"Rotación (veces/año)"},legend:{display:false}}}});
+ mk("c3",{type:"doughnut",data:{labels:AL,datasets:[{data:AL.map((_,i)=>L.filter(p=>p[2]==i).reduce((s,p)=>s+p[3]*p[5],0)),backgroundColor:col,borderWidth:0}]},options:{plugins:{title:{display:true,text:"Inventario por almacén"}}}});
+ mk("c4",{type:"line",data:{labels:MS.slice(12-n),datasets:[{label:"Unidades en stock",data:[...Array(n).keys()].map(k=>Math.round(tot*(1+.12*Math.sin(k*1.3)*(n-1-k)/n))),borderColor:"#34d399",tension:.35}]},options:{plugins:{title:{display:true,text:"Evolución del stock (unidades)"},legend:{display:false}}}})};
+ D.querySelectorAll("select").forEach(s=>s.onchange=draw);D.querySelector("#rs").onclick=()=>{D.querySelectorAll("select").forEach(s=>s.value=s.id=="n"?"3":"-1");draw()};draw()}
+function exe(){const D=document.getElementById("dash");D.innerHTML=`<div class="fil"><select id="q"><option value="-1">Año completo</option><option value="0">T1</option><option value="1">T2</option><option value="2">T3</option><option value="3">T4</option></select><button class="btn" id="rs">Restablecer</button></div><div id="o"></div>`;
+ const draw=()=>{const q=+D.querySelector("#q").value,ms=q<0?[...Array(12).keys()]:[0,1,2].map(i=>q*3+i),o=D.querySelector("#o");
+ const inc=(Y,m)=>R.reduce((s,_,a)=>s+C.reduce((t,_c,b)=>t+val(Y,m,a,b),0),0),gas=(Y,m)=>Math.round(inc(Y,m)*(.79-.002*m)),S=(f,Y)=>ms.reduce((s,m)=>s+f(Y,m),0);
+ const I=S(inc,2025),G=S(gas,2025),U=I-G,I0=S(inc,2024),U0=I0-S(gas,2024);
+ o.innerHTML=kp([["Ingresos",fmt(I),tag(pc(I,I0))],["Gastos",fmt(G),tag(pc(G,S(gas,2024)))],["Utilidad",fmt(U),tag(pc(U,U0))],["Margen",(U/I*100).toFixed(1)+" %"],["Cumplimiento comercial",(I/ms.reduce((s,m)=>s+R.reduce((t,_,a)=>t+C.reduce((u,_c,b)=>u+meta(2025,m,a,b),0),0),0)*100).toFixed(1)+" %"],["Inventario valorizado","S/ "+P.reduce((s,p)=>s+p[3]*p[5],0).toLocaleString("es-PE")]])+`<div class="ch"><div><canvas id="c1"></canvas></div><div><canvas id="c2"></canvas></div><div><canvas id="c3"></canvas></div></div><div class="ins"><b>Visión ejecutiva:</b> los ingresos ${I>=I0?"crecen":"caen"} ${Math.abs(pc(I,I0)).toFixed(1)} % frente al año anterior y el margen se ubica en ${(U/I*100).toFixed(1)} %. El mes más fuerte es <b>${MS[ms.reduce((b,m)=>inc(2025,m)>inc(2025,b)?m:b,ms[0])]}</b>. Se sugiere vigilar los gastos, que absorben ${(G/I*100).toFixed(0)} % de lo que se factura.</div>`;
+ mk("c1",{type:"line",data:{labels:ms.map(m=>MS[m]),datasets:[{label:"Ingresos",data:ms.map(m=>inc(2025,m)),borderColor:"#38BDF8",tension:.35},{label:"Gastos",data:ms.map(m=>gas(2025,m)),borderColor:"#f87171",tension:.35}]},options:{plugins:{title:{display:true,text:"Ingresos y gastos (S/ miles)"}}}});
+ mk("c2",{type:"bar",data:{labels:ms.map(m=>MS[m]),datasets:[{label:"Utilidad",data:ms.map(m=>inc(2025,m)-gas(2025,m)),backgroundColor:"#2563EB"},{label:"Año anterior",data:ms.map(m=>inc(2024,m)-gas(2024,m)),backgroundColor:"#334155"}]},options:{plugins:{title:{display:true,text:"Rentabilidad mensual: comparación de periodos"}}}});
+ mk("c3",{type:"doughnut",data:{labels:R,datasets:[{data:R.map((_,a)=>ms.reduce((s,m)=>s+C.reduce((t,_c,b)=>t+val(2025,m,a,b),0),0)),backgroundColor:col,borderWidth:0}]},options:{plugins:{title:{display:true,text:"Distribución de ingresos por unidad (región)"}}}})};
+ D.querySelector("#q").onchange=draw;D.querySelector("#rs").onclick=()=>{D.querySelector("#q").value="-1";draw()};draw()}
+const T=[sales,inv,exe];let started=false;
+function load(i){document.getElementById("dash").innerHTML='<div class="empty">Cargando…</div>';requestAnimationFrame(()=>T[i]())}
+document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#tabs button").forEach(x=>x.classList.remove("on"));b.classList.add("on");load(+b.dataset.t)});
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();if(window.Chart)load(0)}},{rootMargin:"200px"}).observe(document.getElementById("dash"));
+</script></body></html>
